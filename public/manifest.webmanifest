@@ -1,0 +1,27 @@
+{
+  "name": "PortDeck — Web Port Library",
+  "short_name": "PortDeck",
+  "description": "Über 1100 Web-Game-Ports an einem Ort: suchen, filtern, spielen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#07080c",
+  "theme_color": "#07080c",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Alle Spiele", "url": "./#/browse" },
+    { "name": "Favoriten", "url": "./#/favorites" }
+  ]
+}
